@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "sequence": 3,
-  "published": "2026-11-24T18:07:12Z",
-  "expires": "2026-12-24T18:07:12Z",
+  "sequence": 4,
+  "published": "2026-12-04T15:13:41Z",
+  "expires": "2027-01-03T15:13:41Z",
   "shells": {
     "1": ">=0.1.1"
   },
